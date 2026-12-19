@@ -5016,6 +5016,18 @@
             "date": "2026-12-15 10:11:12",
             "version": "20261215",
             "commenturl": "https://github.com/qd-today/templates/issues/1244"
+        },
+        "萌の领域": {
+            "name": "萌の领域",
+            "author": "雨隧",
+            "url": "https://raw.githubusercontent.com/qd-today/templates/master/moezone.har",
+            "update": false,
+            "comments": "https://www.moezone.app，填入cookies",
+            "filename": "moezone.har",
+            "content": "W3siY29tbWVudCI6ICIxLiDojrflj5bliqjmgIEgX25vbmNlIOW5tuagoemqjOeZu+W9leeKtuaAgSIsICJyZXF1ZXN0IjogeyJtZXRob2QiOiAiR0VUIiwgInVybCI6ICJodHRwczovL3d3dy5tb2V6b25lLmFwcC93cC1hZG1pbi9hZG1pbi1hamF4LnBocD9hY3Rpb249NTVlNzUxZGIyY2E0NzNjMDRiYTE2NjFhM2NkYzhkMWYmYjczOTM4MDdkZjA4OTI2ZmVmOWUzM2I4OTVkYWMzZmUlNUJ0eXBlJTVEPWNoZWNrVW5yZWFkIiwgImhlYWRlcnMiOiBbeyJuYW1lIjogIlVzZXItQWdlbnQiLCAidmFsdWUiOiAiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzNC4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xMzQuMC4wLjAifSwgeyJuYW1lIjogIlJlZmVyZXIiLCAidmFsdWUiOiAiaHR0cHM6Ly93d3cubW9lem9uZS5hcHAvIn0sIHsibmFtZSI6ICJBY2NlcHQiLCAidmFsdWUiOiAiKi8qIn0sIHsibmFtZSI6ICJDb29raWUiLCAidmFsdWUiOiAie3tjb29raWV9fSJ9XSwgImNvb2tpZXMiOiBbXSwgImRhdGEiOiAiIn0sICJydWxlIjogeyJzdWNjZXNzX2Fzc2VydHMiOiBbeyJyZSI6ICJcIl9ub25jZVwiOlxccypcIlteXCJdK1wiIiwgImZyb20iOiAiY29udGVudCJ9XSwgImZhaWxlZF9hc3NlcnRzIjogW3sicmUiOiAiXCJpc0xvZ2dlZEluXCI6XFxzKmZhbHNlIiwgImZyb20iOiAiY29udGVudCJ9LCB7InJlIjogIlwidXNlclwiOlxccypcXHtbXn1dKlwiaWRcIjpcXHMqMFssfV0iLCAiZnJvbSI6ICJjb250ZW50In1dLCAiZXh0cmFjdF92YXJpYWJsZXMiOiBbeyJuYW1lIjogIl9ub25jZSIsICJyZSI6ICJcIl9ub25jZVwiOlxccypcIihbXlwiXSspXCIiLCAiZnJvbSI6ICJjb250ZW50In1dfX0sIHsiY29tbWVudCI6ICIyLiDmiafooYzmr4/ml6Xnrb7liLAiLCAicmVxdWVzdCI6IHsibWV0aG9kIjogIkdFVCIsICJ1cmwiOiAiaHR0cHM6Ly93d3cubW9lem9uZS5hcHAvd3AtYWRtaW4vYWRtaW4tYWpheC5waHA/X25vbmNlPXt7X25vbmNlfX0mYWN0aW9uPTdhZWI1ZGY0MzQ5YWFlMzBmYTEwZDY1NTUyY2ZlMmU2JnR5cGU9Z29TaWduIiwgImhlYWRlcnMiOiBbeyJuYW1lIjogIlVzZXItQWdlbnQiLCAidmFsdWUiOiAiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzNC4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xMzQuMC4wLjAifSwgeyJuYW1lIjogIlJlZmVyZXIiLCAidmFsdWUiOiAiaHR0cHM6Ly93d3cubW9lem9uZS5hcHAvIn0sIHsibmFtZSI6ICJBY2NlcHQiLCAidmFsdWUiOiAiKi8qIn0sIHsibmFtZSI6ICJDb29raWUiLCAidmFsdWUiOiAie3tjb29raWV9fSJ9XSwgImNvb2tpZXMiOiBbXSwgImRhdGEiOiAiIn0sICJydWxlIjogeyJzdWNjZXNzX2Fzc2VydHMiOiBbeyJyZSI6ICJcImNvZGVcIjpcXHMqMCIsICJmcm9tIjogImNvbnRlbnQifV0sICJmYWlsZWRfYXNzZXJ0cyI6IFtdLCAiZXh0cmFjdF92YXJpYWJsZXMiOiBbeyJuYW1lIjogIl9fbG9nX18iLCAicmUiOiAiXCJtc2dcIjpcXHMqXCIoW15cIl0rKVwiIiwgImZyb20iOiAiY29udGVudCJ9XX19XQ==",
+            "date": "2026-12-19 16:07:06",
+            "version": "20261219",
+            "commenturl": "https://github.com/qd-today/templates/issues/1248"
         }
     }
 }
